@@ -1,0 +1,350 @@
+.meeting-detail-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.meeting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.meeting-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.meeting-status-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.meeting-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.join-btn, .cancel-btn, .export-btn {
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.join-btn {
+  background-color: #1890ff;
+  color: white;
+  border: none;
+}
+
+.join-btn:hover {
+  background-color: #40a9ff;
+}
+
+.join-btn.urgent {
+  background-color: #ff4d4f;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 77, 79, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 77, 79, 0);
+  }
+}
+
+.cancel-btn {
+  background-color: white;
+  color: #ff4d4f;
+  border: 1px solid #ff4d4f;
+}
+
+.cancel-btn:hover {
+  background-color: #fff1f0;
+}
+
+.export-btn {
+  background-color: #52c41a;
+  color: white;
+  border: none;
+}
+
+.export-btn:hover {
+  background-color: #73d13d;
+}
+
+.meeting-tabs {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 1.5rem;
+}
+
+.meeting-tabs button {
+  padding: 0.8rem 1.2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.meeting-tabs button.active {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.meeting-tabs button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #1890ff;
+}
+
+.tab-content {
+  padding: 1rem 0;
+}
+
+/* 会议信息标签页 */
+.meeting-info-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-item .label {
+  font-weight: 500;
+  color: #333;
+}
+
+.agenda-content {
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 4px;
+  white-space: pre-wrap;
+  font-family: inherit;
+  margin: 0;
+  border: 1px solid #f0f0f0;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.feature-item {
+  padding: 0.5rem;
+  border-radius: 4px;
+}
+
+.feature-item.enabled {
+  background-color: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.feature-item.disabled {
+  background-color: #f5f5f5;
+  color: #999;
+  border: 1px solid #d9d9d9;
+}
+
+/* 参与者标签页 */
+.participants-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.participants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.participant-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #f0f0f0;
+}
+
+.participant-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.participant-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.participant-email {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.participant-status {
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.participant-status.accepted {
+  background-color: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.participant-status.pending {
+  background-color: #fffbe6;
+  color: #faad14;
+  border: 1px solid #ffe58f;
+}
+
+.participant-status.declined {
+  background-color: #fff2f0;
+  color: #ff4d4f;
+  border: 1px solid #ffccc7;
+}
+
+.invite-btn {
+  align-self: flex-start;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.invite-btn:hover {
+  background-color: #40a9ff;
+}
+
+/* 会议纪要标签页 */
+.notes-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.notes-tab textarea {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 200px;
+  transition: border-color 0.3s;
+}
+
+.notes-tab textarea:focus {
+  border-color: #1890ff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.notes-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.save-notes-btn, .generate-ai-summary-btn {
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.save-notes-btn {
+  background-color: #1890ff;
+  color: white;
+  border: none;
+}
+
+.save-notes-btn:hover {
+  background-color: #40a9ff;
+}
+
+.generate-ai-summary-btn {
+  background-color: white;
+  color: #1890ff;
+  border: 1px solid #1890ff;
+}
+
+.generate-ai-summary-btn:hover {
+  background-color: #e6f7ff;
+}
+
+.notes-placeholder {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px dashed #d9d9d9;
+}
+
+.notes-placeholder p {
+  color: #999;
+  font-size: 1rem;
+}
+
+.loading, .error-message {
+  text-align: center;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin: 2rem auto;
+  max-width: 600px;
+}
+
+.loading {
+  color: #1890ff;
+}
+
+.error-message {
+  color: #ff4d4f;
+}

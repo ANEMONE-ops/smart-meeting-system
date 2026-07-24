@@ -1,0 +1,226 @@
+.translation-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.translation-header {
+  margin-bottom: 2rem;
+}
+
+.translation-header h2 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  color: #333;
+  font-size: 1.8rem;
+}
+
+.translation-description {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.translation-tabs {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 1.5rem;
+}
+
+.translation-tabs button {
+  padding: 0.8rem 1.2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.translation-tabs button.active {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.translation-tabs button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #1890ff;
+}
+
+.tab-content {
+  padding: 1rem 0;
+}
+
+/* 转译记录标签页 */
+.history-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.record-item {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.record-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.record-info {
+  flex: 1;
+}
+
+.record-info h3 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.record-time, .record-languages, .record-duration {
+  margin: 0.3rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.record-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.view-btn, .download-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.3s;
+  border: none;
+  text-align: center;
+}
+
+.view-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #d9d9d9;
+}
+
+.view-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.download-btn {
+  background-color: #1890ff;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #40a9ff;
+}
+
+.no-records {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px dashed #d9d9d9;
+}
+
+.no-records p {
+  color: #999;
+  font-size: 1rem;
+}
+
+/* 语言设置标签页 */
+.settings-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.language-settings, .translation-quality, .auto-translation {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.settings-tab h3 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.settings-tab p {
+  color: #666;
+  margin-bottom: 1.2rem;
+}
+
+.language-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.language-option label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.language-option input[type="checkbox"] {
+  margin: 0;
+}
+
+.quality-option, .auto-option {
+  margin-bottom: 0.8rem;
+}
+
+.quality-option label, .auto-option label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.save-settings-btn {
+  align-self: flex-start;
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+
+.save-settings-btn:hover {
+  background-color: #40a9ff;
+}

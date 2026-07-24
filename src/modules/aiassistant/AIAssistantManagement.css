@@ -1,0 +1,632 @@
+.ai-assistant-management-container {
+  width: 100%;
+}
+
+.ai-assistant-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.ai-assistant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+.ai-assistant-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.settings-btn {
+  background-color: #f0f0f0;
+  color: #555;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.settings-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.ai-assistant-tabs {
+  display: flex;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 1.5rem;
+}
+
+.ai-assistant-tabs button {
+  padding: 0.8rem 1.2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  color: #666;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.ai-assistant-tabs button.active {
+  color: #1890ff;
+  font-weight: 500;
+}
+
+.ai-assistant-tabs button.active::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #1890ff;
+}
+
+.tab-content {
+  padding: 1rem 0;
+}
+
+/* 议程智能优化标签页 */
+.agenda-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.ai-insights-card {
+  background-color: #f6ffed;
+  border: 1px solid #b7eb8f;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.insights-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.insights-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #52c41a;
+}
+
+.insights-badge {
+  background-color: #52c41a;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.insights-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.insight-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.insight-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.insight-text p {
+  margin: 0;
+  color: #333;
+  line-height: 1.5;
+}
+
+.agenda-optimizer {
+  background-color: white;
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+}
+
+.agenda-optimizer h3 {
+  margin: 0 0 1.2rem 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.voice-command-section {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: center;
+}
+
+.voice-input {
+  flex: 1;
+  display: flex;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.voice-input input {
+  flex: 1;
+  padding: 0.8rem;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.voice-btn {
+  background-color: #f0f0f0;
+  border: none;
+  padding: 0.8rem;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: background-color 0.3s;
+}
+
+.voice-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.apply-btn {
+  background-color: #1890ff;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.apply-btn:hover {
+  background-color: #40a9ff;
+}
+
+.optimized-agenda h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.agenda-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.agenda-item {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  border: 1px solid #f0f0f0;
+}
+
+.time-slot {
+  width: 120px;
+  font-weight: 500;
+  color: #333;
+}
+
+.agenda-content {
+  flex: 1;
+}
+
+.agenda-content h5 {
+  margin: 0 0 0.3rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.agenda-content p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.time-indicator {
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  margin-left: 1rem;
+}
+
+.time-indicator.optimal {
+  background-color: #f6ffed;
+  color: #52c41a;
+  border: 1px solid #b7eb8f;
+}
+
+.time-indicator.adjusted {
+  background-color: #e6f7ff;
+  color: #1890ff;
+  border: 1px solid #91d5ff;
+}
+
+/* 参会者行为预测标签页 */
+.participants-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.participants-analysis h3 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.analysis-description {
+  margin: 0 0 1.5rem 0;
+  color: #666;
+}
+
+.participants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.participant-card {
+  display: flex;
+  gap: 1.2rem;
+  padding: 1.2rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border: 1px solid #f0f0f0;
+}
+
+.participant-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #1890ff;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.participant-info {
+  flex: 1;
+}
+
+.participant-info h4 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.1rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.role-badge {
+  background-color: #e6f7ff;
+  color: #1890ff;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: normal;
+}
+
+.prediction-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.prediction-item {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.prediction-label {
+  font-weight: 500;
+  color: #555;
+  min-width: 80px;
+}
+
+.prediction-value {
+  color: #666;
+}
+
+.discussion-summary {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.discussion-summary h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.summary-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.summary-item h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.summary-item ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+.summary-item li {
+  margin-bottom: 0.5rem;
+}
+
+/* 个性化提醒标签页 */
+.reminders-tab {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.focus-analysis h3 {
+  margin: 0 0 1.2rem 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.focus-chart {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.chart-placeholder {
+  height: 200px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #666;
+  margin-bottom: 1rem;
+}
+
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.color-dot.high {
+  background-color: #52c41a;
+}
+
+.color-dot.medium {
+  background-color: #faad14;
+}
+
+.color-dot.low {
+  background-color: #ff4d4f;
+}
+
+.focus-insights {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.insight-card {
+  flex: 1;
+  min-width: 300px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.2rem;
+}
+
+.insight-card h4 {
+  margin: 0 0 0.8rem 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.insight-card p {
+  margin: 0 0 0.8rem 0;
+  color: #666;
+}
+
+.insight-card ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+.insight-card li {
+  margin-bottom: 0.3rem;
+}
+
+.personalized-reminders h3 {
+  margin: 0 0 1.2rem 0;
+  font-size: 1.3rem;
+  color: #333;
+}
+
+.reminder-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.setting-item {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 1.2rem;
+}
+
+.setting-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.setting-header h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.setting-item p {
+  margin: 0 0 0.8rem 0;
+  color: #666;
+}
+
+.setting-item select {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* 开关样式 */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 20px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  transition: .4s;
+  border-radius: 20px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: #1890ff;
+}
+
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .ai-assistant-container {
+    padding: 1.5rem;
+  }
+  
+  .voice-command-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .apply-btn {
+    width: 100%;
+  }
+  
+  .agenda-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .time-slot {
+    margin-bottom: 0.5rem;
+  }
+  
+  .time-indicator {
+    margin: 0.5rem 0 0 0;
+  }
+  
+  .focus-insights {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .ai-assistant-tabs {
+    flex-wrap: wrap;
+  }
+  
+  .ai-assistant-tabs button {
+    padding: 0.6rem 1rem;
+  }
+  
+  .participant-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .prediction-item {
+    flex-direction: column;
+    gap: 0.2rem;
+  }
+  
+  .prediction-label {
+    min-width: auto;
+  }
+}

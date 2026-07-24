@@ -1,0 +1,128 @@
+/* App.css */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background-color: #001529;
+  color: white;
+  padding: 1rem 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.main-content {
+  flex: 1;
+  background-color: #f0f2f5;
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+/* 导航菜单样式 */
+.nav-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-item {
+  padding: 0.8rem 1.5rem;
+  margin: 0.5rem 0.8rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  position: relative;
+  overflow: hidden;
+}
+
+.nav-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: all 0.5s;
+}
+
+.nav-item:hover::before {
+  left: 100%;
+}
+
+.nav-item:hover {
+  background-color: #1890ff;
+  transform: translateX(5px);
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.nav-item.active {
+  background-color: #1890ff;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.3);
+}
+
+.nav-item-icon {
+  margin-right: 0.8rem;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.nav-item-text {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  display: block;
+  width: 100%;
+  transition: color 0.3s;
+}
+
+.nav-item:hover .nav-item-text {
+  color: #ffffff;
+}
+
+/* 系统标题样式 */
+.system-title {
+  padding: 1.2rem 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 1.2rem;
+  text-align: center;
+  color: #1890ff;
+  text-shadow: 0 0 10px rgba(24, 144, 255, 0.5);
+  letter-spacing: 1px;
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .app-container {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+    height: auto;
+  }
+  
+  .main-content {
+    padding: 1rem;
+  }
+  
+  .nav-item {
+    margin: 0.3rem 0.5rem;
+    padding: 0.6rem 1rem;
+  }
+  
+  .system-title {
+    padding: 0.8rem;
+    font-size: 1.1rem;
+  }
+}
